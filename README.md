@@ -1,0 +1,1 @@
+This folder consists of the Machine Learning Algorithms written in Google Colabs for both AM and Hybrid Processes. The MLs are Polynomial Regression, Random Forest Regression, DT, GBR, XGBoost, CATBoost, AdaBoost, ETR, EBM, and SVR
